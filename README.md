@@ -2,8 +2,8 @@
 
 ## Latest blog posts
 
+* [Django-related Deals for Black Friday 2026](https://adamj.eu/tech/2026/11/23/django-black-friday-deals-2026/) (2026-11-23)
 * [Zsh: measure command durations with the time command, TIMEFMT, and REPORTTIME](https://adamj.eu/tech/2026/11/09/zsh-time/) (2026-11-09)
 * [Django: introducing django-launch-editor for jump-to-file debugging](https://adamj.eu/tech/2026/11/08/introducing-django-launch-editor/) (2026-11-08)
 * [Zsh: glob case-insensitively with the (#i) glob flag and the no_case_glob option](https://adamj.eu/tech/2026/10/30/zsh-case-insensitive-globbing/) (2026-10-30)
 * [Zsh: uncover hidden files in globs with (D)](https://adamj.eu/tech/2026/10/29/zsh-d-glob-qualifier/) (2026-10-29)
-* [Zsh: parse command-line options with zparseopts](https://adamj.eu/tech/2026/10/28/zsh-zparseopts/) (2026-10-28)
